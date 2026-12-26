@@ -1,0 +1,6 @@
+rank,accession,organism,max_score,query_cover,e_value,identity_percent,length_aa
+1,P00698.1,Gallus gallus (Chicken),300,100%,1e-105,100.00,147
+2,P00701.2,Coturnix japonica (Japanese quail),289,100%,4e-101,95.24,147
+3,P00703.2,Meleagris gallopavo (Turkey),286,100%,4e-100,95.24,147
+4,P00702.2,Phasianus colchicus colchicus (Pheasant),280,100%,1e-97,93.20,147
+5,P00700.2,Colinus virginianus (Northern bobwhite),262,88%,1e-90,96.90,129
